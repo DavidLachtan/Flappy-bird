@@ -5,6 +5,8 @@
 
 ### A simple, colorful Flappy Bird game made with Python and Pygame.
 
+### 🎮 [Play the web version](https://davidlachtan.github.io/flappy-bird-web/)
+
 ![Python](https://img.shields.io/badge/Python-3.13+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-2.6.1+-00A86B?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)
